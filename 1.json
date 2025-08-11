@@ -1,0 +1,9 @@
+{
+  "name": "NFT #1",
+  "description": "Mi primer NFT en la tienda",
+  "image": "https://gateway.pinata.cloud/ipfs/bafkreig6b4tsbbol234a7hzkhwnwt4it2irvpv6uqa24siccml7h4hgdyi",
+  "attributes": [
+    { "trait_type": "Color", "value": "Azul" },
+    { "trait_type": "Rareza", "value": "Común" }
+  ]
+}
